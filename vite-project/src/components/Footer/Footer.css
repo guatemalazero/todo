@@ -1,0 +1,10 @@
+.site-footer {
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  padding: 24px 0;
+  color: #9ca3af;
+}
+
+.site-footer p {
+  margin: 0;
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TodoFlow</title>
+
+    <link rel="stylesheet" href="./styles/home.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="logo">TodoFlow</a>
+
+        <nav class="nav">
+          <a href="#" class="nav-link active">Просмотр задач</a>
+          <a href="#" class="nav-link">Личный кабинет</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="container tasks-section">
+        <div class="page-header">
+          <span class="eyebrow">Todo manager</span>
+          <h1>Мои задачи</h1>
+          <p>
+            Создавай, редактируй, сохраняй и удаляй задачи прямо на одной
+            странице.
+          </p>
+        </div>
+
+        <form class="create-task-card">
+          <div class="form-group">
+            <label for="task-title">Новая задача</label>
+            <input
+              id="task-title"
+              type="text"
+              placeholder="Например: подключить backend API"
+            />
+          </div>
+
+          <button class="create-btn" type="submit">Создать</button>
+        </form>
+
+        <div class="tasks-list">
+          <article class="task-card">
+            <div class="task-info">
+              <input class="editable-title" value="Сделать React todo app" />
+              <span class="status status-progress">В процессе</span>
+            </div>
+
+            <div class="task-actions">
+              <button class="save-btn">Сохранить</button>
+              <button class="change-status-btn">Сменить статус</button>
+              <button class="delete-btn">Удалить</button>
+            </div>
+          </article>
+
+          <article class="task-card">
+            <div class="task-info">
+              <input class="editable-title" value="Подключить backend API" />
+              <span class="status status-pending">Ожидает</span>
+            </div>
+
+            <div class="task-actions">
+              <button class="save-btn">Сохранить</button>
+              <button class="change-status-btn">Сменить статус</button>
+              <button class="delete-btn">Удалить</button>
+            </div>
+          </article>
+
+          <article class="task-card">
+            <div class="task-info">
+              <input class="editable-title" value="Сверстать todo интерфейс" />
+              <span class="status status-done">Готово</span>
+            </div>
+
+            <div class="task-actions">
+              <button class="save-btn">Сохранить</button>
+              <button class="change-status-btn">Сменить статус</button>
+              <button class="delete-btn">Удалить</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>TodoFlow · Footer placeholder</p>
+      </div>
+    </footer>
+  </body>
+</html>
